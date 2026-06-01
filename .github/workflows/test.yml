@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [18, 20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - run: node tests/cases-validator.test.mjs
+        name: Validate case library
+      - run: node tests/references-validator.test.mjs
+        name: Validate reference consistency
+      - run: |
+          node scripts/match-cases.mjs "AI工具" > /dev/null
+          node scripts/match-cases.mjs "SaaS" > /dev/null
+        name: Smoke test CLI

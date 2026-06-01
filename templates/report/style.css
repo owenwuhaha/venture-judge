@@ -1,0 +1,31 @@
+/* Venture Judge Report Custom Styles */
+.signal-green { border-top: 4px solid var(--good); }
+.signal-yellow { border-top: 4px solid var(--warn); }
+
+.score-bar { height: 8px; background: var(--surface-2); border-radius: 4px; overflow: hidden; }
+.bar-fill { height: 100%; background: var(--grad); border-radius: 4px; }
+.score-badge { font-size: 1.4em; font-weight: 900; color: var(--accent); }
+.total-score { font-size: 2em; font-weight: 900; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+.flex-between { display: flex; justify-content: space-between; align-items: center; }
+
+.table-wrap { overflow-x: auto; }
+.matrix-table { width: 100%; border-collapse: collapse; font-size: 0.9em; }
+.matrix-table th, .matrix-table td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--border); }
+.matrix-table th { background: var(--surface-2); font-weight: 600; font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-3); }
+
+.steps { display: flex; flex-direction: column; gap: 16px; }
+.step { display: flex; align-items: flex-start; gap: 16px; padding: 16px 20px; background: var(--surface); border-radius: var(--radius-sm); border: 1px solid var(--border); }
+.step-num { width: 40px; height: 40px; border-radius: 50%; background: var(--grad); color: white; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0; }
+
+.metric .n.sub { font-size: 1em; margin-top: 4px; }
+
+.tpl-report .slide { padding: 80px 112px; }
+.tpl-report h2.h2 { font-size: 2.8em; line-height: 1.15; }
+.tpl-report .grid.g2 { grid-template-columns: 1fr 1fr; gap: 20px; }
+.tpl-report .grid.g3 { grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
+
+@media (max-width: 768px) {
+  .tpl-report .slide { padding: 40px 32px; }
+  .tpl-report .grid.g2, .tpl-report .grid.g3 { grid-template-columns: 1fr; }
+}

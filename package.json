@@ -1,0 +1,32 @@
+{
+  "name": "venture-judge",
+  "version": "0.1.0",
+  "private": false,
+  "description": "创业评估师 — 像投资人一样思考，像创业者一样行动。融合有序创业24步法、一人公司商业判断、VC投研7维框架。支持评判卡、深度分析、HTML PPT报告生成。",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "npm run test:cases && npm run test:references && npm run test:cli",
+    "test:cases": "node tests/cases-validator.test.mjs",
+    "test:references": "node tests/references-validator.test.mjs",
+    "test:cli": "node tests/match-cases.test.mjs",
+    "validate": "npm test",
+    "match": "node scripts/match-cases.mjs"
+  },
+  "keywords": [
+    "venture",
+    "startup",
+    "judge",
+    "evaluation",
+    "skill",
+    "pi",
+    "entrepreneurship",
+    "vc",
+    "one-person-company",
+    "创业",
+    "投资"
+  ]
+}
