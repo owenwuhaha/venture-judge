@@ -2,11 +2,11 @@
   <a href="README.md">🇨🇳 中文</a>
 </div>
 
-# 🧭 Venture Judge — 创业评估师
+# 🧭 Venture Judge — Startup Evaluation Skill
 
-> **像投资人一样思考，像创业者一样行动。**
+> **Think like an investor. Act like a founder.**
 >
-> 融合 MIT 有序创业24步法 · 一人公司商业判断 · VC投研7维框架 · HTML PPT报告引擎
+> MIT 24-Step Methodology · One-Person Company Judgment · VC 7-Dimension Framework · HTML PPT Report Engine
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/Version-v0.1--alpha-blue)](CHANGELOG.md)
@@ -14,225 +14,213 @@
 
 ---
 
-## 🎯 这是什么
+## 🎯 What Is This
 
-创业想法满天飞，但**哪个值得做？**
+Startup ideas are everywhere — but **which ones are worth pursuing?**
 
-Venture Judge 整合了三套经过验证的开源方法论，提供从点子到商业判断的完整评估流水线：
+Venture Judge integrates three battle-tested open-source methodologies into a complete evaluation pipeline, from idea to business judgment:
 
-| 方法论 | 来源 | 在本技能中的角色 |
-|--------|------|-----------------|
-| **有序创业24步法** (MIT Bill Aulet) | [idea-to-startup](F:\owen\vc\idea-to-startup) | 系统化创业方法论骨架 — 「怎么做」 |
-| **一人公司商业判断** | [one-person-company-skill](F:\owen\vc\one-person-company-skill-main) | 锋利商业判断 + 150+真实案例库 — 「能收钱吗」 |
-| **VC投研7维框架** | [vc-diligence](F:\owen\vc\vc-diligence-main) | 结构化评分 + Red Flags + 投资决策 — 「值得投吗」 |
-| **HTML PPT报告引擎** | [html-ppt](C:\Users\Administrator\.agents\skills\html-ppt) | 36主题 + 31布局 + 演讲者模式 — 「怎么展示」 |
+| Methodology | Source | Role in This Skill |
+|-------------|--------|--------------------|
+| **MIT 24-Step Methodology** (Bill Aulet) | [idea-to-startup](https://github.com/tonyfeng2018/startup-idea) | Systematic entrepreneurial methodology — "How to do it" |
+| **One-Person Company Judgment** | [one-person-company-skill](https://github.com/Fangx-AI/one-person-company-skill) | Sharp business judgment + 150+ real case library — "Can it make money?" |
+| **VC 7-Dimension Framework** | [vc-diligence](https://github.com/tonyfeng2018/vc-diligence) | Structured scoring + Red Flags + investment decisions — "Is it worth investing?" |
+| **HTML PPT Report Engine** | [html-ppt](https://github.com/lewislulu/html-ppt-skill) | 36 themes + 31 layouts + speaker mode — "How to present" |
 
-### 核心输出
+### Core Deliverables
 
-| 输出 | 说明 |
-|------|------|
-| 🎯 **创业评判卡** | 信号灯 + 三轴评分 + 七维分析 + 案例对标 + Red Flags + 下一步行动 |
-| 📄 **HTML PPT报告** | 基于 html-ppt 的 11 页交互式分析报告，可路演、可分享 |
-| 📂 **案例对标** | 每个判断背后有来自 150+ 案例库的真实成功/警示案例背书 |
+| Output | Description |
+|--------|-------------|
+| 🎯 **Judgment Card** | Traffic light + 3-axis scoring + 7-dimension analysis + case benchmarking + Red Flags + next steps |
+| 📄 **HTML PPT Report** | 11-page interactive analysis report based on html-ppt, ready for pitch and sharing |
+| 📂 **Case Benchmarking** | Every judgment backed by real success/warning stories from 150+ case library |
 
 ---
 
-## ⚡ 30 秒快速开始
+## ⚡ 30-Second Quick Start
 
 ```bash
 git clone https://github.com/<your-org>/venture-judge
 cd venture-judge
 ```
 
-在支持 Pi Skills 的 AI 工具中加载 `SKILL.md`，然后直接输入：
+Load `SKILL.md` as a skill in any AI tool that supports Pi Skills, then simply type:
 
 ```
-/judge 我想做一个 AI 帮小红书商家写种草文案的工具
-/report 有一个 SaaS 项目，1000用户但没有收入，帮我出分析报告
-/pitch 我们团队做了具身智能机器人，想找天使轮投资
-/deep 帮我系统性验证一个 AI 换装创业想法
-/compete 帮我分析 AI 简历工具的市场竞争格局
-/cases 有没有像我这样做开发者工具的人成功/失败的案例
+/judge I want to build an AI tool that helps Xiaohongshu merchants write product种草 copy
+/report I have a SaaS project with 1000 users but no revenue, give me an analysis report
+/pitch Our team built an embodied intelligent robot, looking for angel investment
+/deep Help me systematically validate an AI virtual try-on startup idea
+/compete Analyze the competitive landscape of AI resume tools
+/cases Are there any successful/failed cases of people building developer tools like mine?
 ```
 
 ---
 
-## 📋 入口命令
+## 📋 Entry Commands
 
-| 命令 | 输出 | 主轴 | 适用场景 |
-|------|------|:----:|---------|
-| `/judge` 或 `/评判` | 文本评判卡（最快） | 创始人轴 | 快速判断想法是否靠谱 |
-| `/report` 或 `/报告` | 评判卡 + HTML PPT 报告 | 创始人轴 | 想保存/分享分析结果 |
-| `/deep` 或 `/深度` | 评判卡 + 24步法分步引导 | 创始人轴 | 想系统执行创业方法论 |
-| `/pitch` 或 `/路演` | HTML PPT 报告（路演优化版） | 投资人轴 | 准备给投资人看 |
-| `/compete` 或 `/竞争` | 竞争格局分析 + HTML 报告 | 创始人轴 | 只想看竞争格局 |
-| `/cases` 或 `/案例` | 案例对标分析 + HTML 报告 | 一人公司轴 | 只想看同类案例 |
+| Command | Output | Primary Axis | Use Case |
+|---------|--------|:------------:|----------|
+| `/judge` | Text judgment card (fastest) | Founder Axis | Quick idea validation |
+| `/report` | Judgment card + HTML PPT report | Founder Axis | Save/share analysis results |
+| `/deep` | Judgment card + 24-step guided walkthrough | Founder Axis | Systematic entrepreneurial methodology |
+| `/pitch` | HTML PPT report (pitch-optimized) | Investor Axis | Prepare for investor meetings |
+| `/compete` | Competitive landscape analysis + HTML report | Founder Axis | Focus on competitive analysis |
+| `/cases` | Case benchmarking analysis + HTML report | OPC Axis | Focus on similar cases |
 
 ---
 
-## 🏗️ 项目结构
+## 🏗️ Project Structure
 
 ```
 venture-judge/
 │
-├── SKILL.md                         ← 🔑 主技能文件（AI读取的入口）
-├── README.md                        ← 英文说明
-├── README.zh.md                     ← 中文说明
-├── CHANGELOG.md                     ← 版本历史
-├── CONTRIBUTING.md                  ← 贡献指南
-├── LICENSE                          ← MIT 协议
-├── package.json                     ← npm 包信息
+├── SKILL.md                         ← 🔑 Main skill file (AI entry point)
+├── README.md                        ← Chinese documentation
+├── README.en.md                     ← English documentation
+├── CHANGELOG.md                     ← Version history
+├── CONTRIBUTING.md                  ← Contribution guide
+├── LICENSE                          ← MIT License
+├── package.json                     ← npm package info
 │
-├── references/                      ← 📚 方法论文档
-│   ├── 24-steps-detailed-guide.md   ← [来自 idea-to-startup] 923行24步法详解
-│   ├── business-judgment.md         ← [来自 OPC] 商业判断卡模板
-│   ├── business-model-delivery.md   ← [来自 OPC] 商业模式和定价
-│   ├── local-execution.md           ← [来自 OPC] 本土执行现实
-│   ├── case-intelligence.md         ← [来自 OPC] 案例检索逻辑
-│   ├── answer-quality.md            ← [来自 OPC] 回答质量标准
-│   ├── judgment-card.md             ← ✨ 新增：评判卡输出模板
-│   ├── case-matching.md             ← ✨ 新增：案例匹配引擎规则
-│   ├── axis-switching.md            ← ✨ 新增：三轴切换逻辑
-│   ├── report-template.md           ← ✨ 新增：HTML PPT报告模板说明
-│   ├── red-flags.md                 ← ✨ 新增：Red Flags 分类库（整合VC）
-│   ├── seven-dimensions.md          ← ✨ 新增：七维评分细则
-│   ├── methodology-steps.md         ← ✨ 新增：24步法映射索引
-│   ├── vc-diligence-framework.md    ← [来自 vc-diligence] VC完整框架
-│   └── vc-user-guide.md             ← [来自 vc-diligence] 用户指南
+├── references/                      ← 📚 Methodology documents
+│   ├── 24-steps-detailed-guide.md   ← [from idea-to-startup] 923-line 24-step guide
+│   ├── business-judgment.md         ← [from OPC] Business judgment card template
+│   ├── business-model-delivery.md   ← [from OPC] Business model & pricing
+│   ├── local-execution.md           ← [from OPC] Local execution reality
+│   ├── case-intelligence.md         ← [from OPC] Case retrieval logic
+│   ├── answer-quality.md            ← [from OPC] Answer quality standards
+│   ├── judgment-card.md             ← ✨ New: Judgment card output template
+│   ├── case-matching.md             ← ✨ New: Case matching engine rules
+│   ├── axis-switching.md            ← ✨ New: 3-axis switching logic
+│   ├── report-template.md           ← ✨ New: HTML PPT report template guide
+│   ├── red-flags.md                 ← ✨ New: Red Flags classification (VC integrated)
+│   ├── seven-dimensions.md          ← ✨ New: 7-dimension scoring details
+│   ├── methodology-steps.md         ← ✨ New: 24-step mapping index
+│   ├── vc-diligence-framework.md    ← [from vc-diligence] Complete VC framework
+│   └── vc-user-guide.md             ← [from vc-diligence] User guide
 │
-├── knowledge/                       ← 🧠 核心知识库
-│   ├── cases/                       ← [来自 OPC] 案例库（150+）
-│   │   ├── gold/gold-cases.jsonl    ← 30 个金标案例
-│   │   ├── normalized/              ← 100+ 结构化案例
-│   │   ├── raw/                     ← 原始案例数据
-│   │   ├── indexes/                 ← 检索索引
-│   │   └── schema/                  ← 数据结构定义
-│   ├── market-patterns/             ← [来自 OPC] 10个市场模式
-│   ├── github-sources/              ← [来自 OPC] GitHub实操信号
-│   └── evals/                       ← [来自 OPC] 评估基准
+├── knowledge/                       ← 🧠 Core knowledge base
+│   ├── cases/                       ← [from OPC] Case library (150+)
+│   │   ├── gold/gold-cases.jsonl    ← 30 gold-standard cases
+│   │   ├── normalized/              ← 100+ structured cases
+│   │   ├── raw/                     ← Raw case data
+│   │   ├── indexes/                 ← Search indexes
+│   │   └── schema/                  ← Data structure definitions
+│   ├── market-patterns/             ← [from OPC] 10 market patterns
+│   ├── github-sources/              ← [from OPC] GitHub practice signals
+│   └── evals/                       ← [from OPC] Evaluation benchmarks
 │
 ├── templates/
-│   └── report/                      ← ✨ HTML PPT报告模板
-│       ├── index.html               ← 11页主模板
-│       └── style.css                ← 报告专用样式
+│   └── report/                      ← ✨ HTML PPT report template
+│       ├── index.html               ← 11-page main template
+│       └── style.css                ← Report-specific styles
 │
-├── assets/                          ← 🎨 html-ppt 资产
-│   ├── base.css                     ← 设计系统
-│   ├── runtime.js                   ← 键盘导航/演讲者模式
-│   ├── themes/                      ← 36个主题
-│   └── animations/                  ← 27 CSS动画 + 20 canvas特效
+├── assets/                          ← 🎨 html-ppt assets
+│   ├── base.css                     ← Design system
+│   ├── runtime.js                   ← Keyboard navigation / speaker mode
+│   ├── themes/                      ← 36 themes
+│   └── animations/                  ← 27 CSS animations + 20 canvas effects
 │
-├── examples/                        ← 📝 金标问答示例
-│   ├── [来自 OPC] *.md              ← 10+ 个
-│   ├── [来自 vc-diligence] *.md     ← 5 个完整尽调报告
-│   └── ✨ ai-resume-tool.md 等       ← 新增示例
+├── examples/                        ← 📝 Gold-standard Q&A examples
+│   ├── [from OPC] *.md              ← 10+ examples
+│   ├── [from vc-diligence] *.md     ← 5 complete diligence reports
+│   └── ✨ ai-resume-tool.md etc.     ← New examples
 │
 └── scripts/
-    └── match-cases.mjs              ← ✨ 案例匹配CLI工具
+    └── match-cases.mjs              ← ✨ Case matching CLI tool
 ```
 
 ---
 
-## 🧠 核心评估框架
+## 🧠 Core Evaluation Framework
 
-### 三轴评估体系
-
-```
-创始人轴（默认）  →  创始人视角：这个想法能做吗？
-投资人轴          →  投资人视角：这个项目值得投吗？
-一人公司轴        →  独立开发者视角：这个能收钱吗？
-```
-
-### 评估流程
+### 3-Axis Evaluation System
 
 ```
-用户输入 → 阶段诊断 → 证据检索（案例/竞争/市场）→ 三轴评分 → 输出评判卡 / HTML报告
+Founder Axis (default)  →  Founder perspective: Can this idea work?
+Investor Axis           →  Investor perspective: Is this project worth investing?
+OPC Axis                →  Solo developer perspective: Can this generate revenue?
 ```
 
-### 信号灯系统
+### Evaluation Flow
 
-| 信号 | 含义 | 建议 |
-|:----:|------|------|
-| 🟢 可以做 | 付费路径清晰 + 案例支撑 + 无致命Red Flags | 立即验证 |
-| 🟡 谨慎 | 有亮点但有明显风险 | 先验证关键假设 |
-| 🔴 别做 | 商业不成立或风险不可控 | 换方向 |
+```
+User Input → Stage Diagnosis → Evidence Retrieval (cases/competition/market)
+    → 3-Axis Scoring → Output Judgment Card / HTML Report
+```
+
+### Traffic Light System
+
+| Signal | Meaning | Recommendation |
+|:------:|---------|----------------|
+| 🟢 Go | Clear monetization path + case support + no fatal Red Flags | Validate immediately |
+| 🟡 Caution | Has merit but有明显 risks | Validate key assumptions first |
+| 🔴 Stop | Business not viable or risks uncontrollable | Pivot |
 
 ---
 
-## 📖 阅读指南
+## 📖 Reading Guide
 
-| 如果你想了解 | 读这个 |
-|-------------|--------|
-| 快速了解技能能力 | `SKILL.md` |
-| 三轴融合逻辑 + 全部流程 | `.claude/skills/venture-judge/SKILL.md`（Claude版） |
-| 评判卡输出格式 | `references/judgment-card.md` |
-| 案例匹配规则 | `references/case-matching.md` |
-| 24步法详解（923行） | `references/24-steps-detailed-guide.md` |
-| 150+案例库 | `knowledge/cases/` |
-| HTML报告模板 | `templates/report/index.html` |
-| 36个主题展示 | 按T键循环，预览在 `assets/themes/` |
-
----
-
-## 🤝 贡献
-
-欢迎通过 Issue 或 PR 提交：
-1. **新案例** — 真实创业成功/失败案例
-2. **市场模式** — 已验证的赛道商业模式
-3. **纠错** — 过时的竞品信息、价格、渠道数据
-
-详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+| If you want to understand | Read this |
+|---------------------------|-----------|
+| Quick overview of capabilities | `SKILL.md` |
+| 3-axis integration logic + full workflow | `.claude/skills/venture-judge/SKILL.md` |
+| Judgment card output format | `references/judgment-card.md` |
+| Case matching rules | `references/case-matching.md` |
+| 24-step detailed guide (923 lines) | `references/24-steps-detailed-guide.md` |
+| 150+ case library | `knowledge/cases/` |
+| HTML report template | `templates/report/index.html` |
+| 36 theme preview | Press T key to cycle, preview at `assets/themes/` |
 
 ---
 
+## 🤝 Contributing
 
-## ☕ 赞赏支持
+Welcome to submit via Issue or PR:
+1. **New cases** — Real startup success/failure stories
+2. **Market patterns** — Validated business models in various tracks
+3. **Corrections** — Outdated competitor info, pricing, channel data
 
-如果这个小程序对你有所帮助，欢迎请作者喝杯咖啡 ☕
+See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
-<div align="center">
+---
 
-| 微信赞赏 | 支付宝赞赏 |
-|:---:|:---:|
-| ![微信](https://github.com/owenwuhaha/life-script-generator/blob/main/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260520093343_5_13.png) | ![支付宝](https://github.com/owenwuhaha/life-script-generator/blob/main/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260520093414_6_13.jpg) |
+## 📄 License
 
-**你的支持是持续迭代的动力 ❤️**
-## 📄 许可证
-
-MIT © 2025 [吴晓 (crazyowen)](https://github.com/crazyowen)
+MIT © 2025 [Wu Xiao (crazyowen)](https://github.com/crazyowen)
 
 ---
 
 <div align="center">
 
-
-[报告问题](https://github.com/owenwuhaha/Cultural-Tourism-Project-Planning-Skills/issues) · [功能建议](https://github.com/owenwuhaha/Cultural-Tourism-Project-Planning-Skills/issues)
+[Report Issue](https://github.com/owenwuhaha/Cultural-Tourism-Project-Planning-Skills/issues) · [Feature Request](https://github.com/owenwuhaha/Cultural-Tourism-Project-Planning-Skills/issues)
 
 </div>
 
 ---
 
-## 👤 作者
+## 👤 Author
 
-**Venture Judge — 创业评估师**
+**Venture Judge — Startup Evaluation Skill**
 
-- **作者**：疯狂的豇豆（Crazyowen）
-- **官网**：https://www.crazyowen.cn
-- **QQ**：22078369
-
----
-
-**核心理念**：创业不是碰运气，每个想法都值得被认真评判。
+- **Author**: Crazyowen
+- **Website**: https://www.crazyowen.cn
+- **QQ**: 22078369
 
 ---
 
-## 💬 匿名案例分享
+**Core Philosophy**: Entrepreneurship is not about luck. Every idea deserves to be seriously evaluated.
 
-本技能支持 opt-in 匿名案例分享。每次评估后用户可回复 `/share` 自愿贡献匿名评估结果。
+---
 
-**限制：**
-- 不记录项目名、创始人名、公司名、具体收入
-- 仅有用户主动回复才收集
-- 数据以 MIT 协议在 GitHub 公开
-- 用户可反悔
+## 💬 Anonymous Case Sharing
+
+This skill supports opt-in anonymous case sharing. After each evaluation, users can reply `/share` to voluntarily contribute anonymized results.
+
+**Restrictions:**
+- No project name, founder name, company name, or specific revenue recorded
+- Only collected when user actively replies
+- Data published publicly under MIT license on GitHub
+- Users can opt out at any time
 
